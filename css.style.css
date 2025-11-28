@@ -1,0 +1,44 @@
+.container{
+    width: 30vw;
+    height: 70vh;
+    border: 1px solid black;
+    margin: auto;
+    position: relative;
+    top: 100px;
+    display: grid;
+    gap: 5px;
+    padding: 20px;
+
+}
+.from-group{
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+    
+
+}
+.from-group button{
+    width: 25%;
+    font-size: 20px;
+    border: none;
+
+}
+.from-group  input{
+    width: 100%;
+    font-size: 35px;
+    border: 1px solid rgb(220, 210, 210);
+    text-align: end;
+    outline: none;
+    padding-right: 10px;
+
+}
+button.unque{
+    background-color: blue;
+    
+}
+.from-group button:hover{
+    background-color: rgb(169, 170, 170);
+}
+button.unque:hover{
+    background-color: rgb(167, 74, 253);
+}
